@@ -45,7 +45,11 @@ The raw file is not included in this repo; `data/accident_province_summary.xlsx`
 2. **Causes**: accidents and deaths by presumed cause, filtered by province.
 3. **Vehicles**: vehicles involved by type, vehicle mix by province.
 
-The `.pbix` file and screenshots go in `dashboard/` (add them here).
+Open `dashboard/road_accident_dashboard.pbix` in Power BI Desktop (Windows) to explore it interactively.
+
+| Page 1: Overview | Page 2: Causes | Page 3: Vehicles |
+|---|---|---|
+| ![Overview](dashboard/page1_overview.png) | ![Causes](dashboard/page2_causes.png) | ![Vehicles](dashboard/page3_vehicles.png) |
 
 ## My contribution
 - Cleaned and grouped the data using Python.
